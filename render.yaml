@@ -2,7 +2,7 @@ services:
   - type: web
     name: moviehub
     runtime: docker
-    plan: starter
+    plan: free
     healthCheckPath: /api/movies
     envVars:
       - key: DATABASE_URL

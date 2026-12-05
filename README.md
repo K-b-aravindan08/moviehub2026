@@ -52,9 +52,9 @@ The Docker image includes FFmpeg and starts the FastAPI server.
 ## Render deployment
 
 1. Push this project to GitHub.
-2. In Render, create a Blueprint from `render.yaml`.
+2. In Render, create a Blueprint from `render.yaml` (configured for the Free web-service plan).
 3. Enter the Supabase database URL, Supabase URL, service-role key, and administrator credentials.
-4. Deploy. Render builds the Docker image and gives the application a permanent public HTTPS URL.
+4. Deploy. Render builds the Docker image and gives the application a public HTTPS URL. Free services can sleep when idle and take time to wake; use a paid instance for consistently available production service.
 5. Set `APP_BASE_URL` to the Render public URL.
 
 ## Database
