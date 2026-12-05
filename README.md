@@ -44,7 +44,7 @@ Open `http://localhost:8000`.
 
 ```bash
 docker build -t moviehub .
-docker run --env-file .env -p 8000:8000 moviehub
+docker run --env-file .env -p 8000:10000 moviehub
 ```
 
 The Docker image includes FFmpeg and starts the FastAPI server.
